@@ -1,31 +1,3 @@
-# =============================================================
-# COMPROBADOR DE CONECTIVIDAD DE SITIOS WEB
-# =============================================================
-# LIBRERÍAS NECESARIAS:
-#   Todas incluidas en Python. NO necesitas instalar nada.
-#
-#   - tkinter               : Para crear la interfaz gráfica (GUI)
-#   - urllib.request        : Para hacer peticiones HTTP a sitios web
-#   - urllib.error          : Para capturar errores de conexión HTTP
-#   - threading             : Para no congelar la interfaz mientras comprueba
-#   - datetime              : Para registrar la fecha/hora de cada comprobación
-#
-# CÓMO FUNCIONA:
-#   1. El usuario escribe una URL (o varias) en el campo de entrada
-#   2. El programa hace una petición HTTP a esa dirección usando urllib
-#   3. Si el servidor responde con código 200 → el sitio está activo ✅
-#   4. Cualquier otro código o error → el sitio no está disponible ❌
-#   5. Se muestra un historial con todas las comprobaciones realizadas
-#
-# ¿QUÉ ES UN CÓDIGO HTTP?
-#   Los servidores web responden con un número que indica el resultado:
-#   200 = OK (sitio funcionando correctamente)
-#   301 = Redirección permanente
-#   403 = Prohibido (existe pero no tienes acceso)
-#   404 = No encontrado
-#   500 = Error interno del servidor
-# =============================================================
-
 import tkinter as tk
 from tkinter import font as tkfont
 import urllib.request    # Para abrir URLs y obtener respuestas HTTP
